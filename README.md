@@ -53,7 +53,7 @@ Me apasiona resolver problemas, aprender todo el tiempo y crear tecnología con 
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Emilia-Zuniga&theme=tokyo-night&hide_border=true&area=true" />
+  <img width="95%" src="https://ghchart.rshah.org/7AA2F7/Emilia-Zuniga" alt="Calendario de contribuciones" />
 </p>
 
 ---
