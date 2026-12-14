@@ -69,6 +69,33 @@ Me apasiona resolver problemas, aprender todo el tiempo y crear tecnología con 
 
 ---
 
+## 📰 En los medios
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://expansion.mx/tecnologia/2023/06/15/estudiantes-mexicanos-ganan-reto-de-programacion-de-apple">
+        <b>Estudiantes mexicanos ganan reto de programación de Apple</b>
+      </a>
+      <br/><sub>📰 Expansión · junio 2023</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://www.generacionuniversitaria.com.mx/vida-universitaria/apple-reconoce-a-joven-de-unach-por-crea-app-de-matematicas/">
+        <b>Apple reconoce a joven de UNACH por crear app de matemáticas</b>
+      </a>
+      <br/><sub>📰 Generación Universitaria · El Universal · junio 2023</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://cmlab.org/historias-de-impacto/">
+        <b>Del sueño a la innovación: el viaje de una Changemaker en el Swift Student Challenge</b>
+      </a>
+      <br/><sub>🌱 Changemakers Community · Historias de impacto</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1000&color=9ECE6A&center=true&vCenter=true&width=500&lines=%C2%A1Gracias+por+visitar+mi+perfil!;Hablemos+de+tecnolog%C3%ADa+con+impacto+social" alt="Typing SVG" />
 </p>
