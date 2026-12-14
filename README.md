@@ -34,19 +34,6 @@ Me apasiona resolver problemas, aprender todo el tiempo y crear tecnología con 
 
 ---
 
-## 💼 Experiencia
-
-| Rol | Organización | Periodo |
-|---|---|---|
-| Desarrolladora de software | Agencia Digital de Innovación Pública (ADIP) · CDMX | 2026 – actual |
-| Desarrolladora (React Native, PostgreSQL, Figma) | CORMAGO | 2025 – 2026 |
-| Encargada de informática y ciberseguridad | Secretaría de Seguridad Pública · Chiapas | 2024 – 2025 |
-| Docente de Ingeniería en Software | Universidad Autónoma de Chiapas | 2023 – 2024 |
-| Desarrolladora: migración de OSB a Node.js + TypeScript | Tigo Guatemala (remoto) | 2023 – 2024 |
-| Backend developer | Arrendadora de Soconusco | 2023 – 2024 |
-
----
-
 ## 🚀 Proyectos destacados
 
 - **Matzu**: app en SwiftUI para aprender a resolver ecuaciones de primer y segundo grado. *Ganadora del Swift Student Challenge 2023.*
