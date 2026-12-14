@@ -53,7 +53,7 @@ Me apasiona resolver problemas, aprender todo el tiempo y crear tecnología con 
 </p>
 
 <p align="center">
-  <img width="95%" src="https://ghchart.rshah.org/7AA2F7/Emilia-Zuniga" alt="Calendario de contribuciones" />
+  <img width="95%" src="https://raw.githubusercontent.com/Emilia-Zuniga/Emilia-Zuniga/output/snake.svg" alt="Víbora de contribuciones" />
 </p>
 
 ---
