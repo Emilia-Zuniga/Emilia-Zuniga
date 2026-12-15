@@ -12,13 +12,12 @@
 ## 👩‍💻 Sobre mí
 
 Soy **Ingeniera en Desarrollo y Tecnologías de Software** por la Universidad Autónoma de Chiapas y vivo en la Ciudad de México.
-Actualmente trabajo como **desarrolladora de software en la Agencia Digital de Innovación Pública (ADIP)** de la CDMX, donde construyo sistemas internos para el manejo y la consulta de información.
+Actualmente trabajo como **desarrolladora de software** en la CDMX, donde construyo sistemas para el manejo y la consulta de información.
 
-Me apasiona resolver problemas, aprender todo el tiempo y crear tecnología con impacto social, sobre todo en **educación** y **servicio público**.
+Me apasiona resolver problemas, aprender, generar conocimiento y crear tecnología con impacto social, sobre todo en **educación** y **servicio público**.
 
 - 🔭 Ahora trabajo en: sistemas internos con **React, Next.js y PostgreSQL**
 - 🍎 Ganadora del **Swift Student Challenge 2023** de Apple
-- 🧑‍🏫 He sido docente de Ingeniería en Software y me encanta enseñar
 - 🌱 Sigo aprendiendo: arquitectura de microservicios y computación en la nube
 - 💬 Hablo de: desarrollo web, apps con Swift, bases de datos y metodologías ágiles (Scrum)
 
